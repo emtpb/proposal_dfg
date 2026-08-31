@@ -124,6 +124,33 @@
     \AddToHook{begindocument/end}{\settitle}
 }
 
+\DeclareOption{53.05}{
+    \renewcommand{\maxpage}{17}
+    \renewcommand{\pagemark}{\page{} \thepage{} \ofmax{} \maxpage{}}
+    \renewcommand{\formnumber}{53.05}
+    \renewcommand{\formdate}{09/25}
+    \@ifclasswith{proposal}{german}{%
+        \renewcommand{\settitle}{%
+            {\raggedright{}\normalsize\bfseries
+            Beschreibung des Vorhabens - Emmy Noether-Programm\par
+            \@applicant\par
+            \@project\par
+            \rule{\textwidth}{0.5pt}\par
+            Beschreibung des Vorhabens}
+        }
+    }{%
+        \renewcommand{\settitle}{%
+            {\raggedright{}\normalsize\bfseries
+            Project Description - Emmy Noether Programme\par
+            \@applicant\par
+            \@project\par
+            \rule{\textwidth}{0.5pt}\par
+            Project Description}
+        }
+    }
+    \AddToHook{begindocument/end}{\settitle}
+}
+
 \DeclareOption{53.20}{
     \renewcommand{\pagemark}{\page{} \thepage{}}
     \renewcommand{\formnumber}{53.20}
@@ -151,7 +178,8 @@
 }
 
 \DeclareOption{53.200}{
-    \renewcommand{\pagemark}{\page{} \thepage{} \of{} \pageref{LastPage}}
+    \renewcommand{\maxpage}{4}
+    \renewcommand{\pagemark}{\page{} \thepage{} \of{} \maxpage{}}
     \renewcommand{\formnumber}{53.200}
     \renewcommand{\formdate}{07/25}
 }
