@@ -9,6 +9,7 @@ Features
 
 * English and German versions of [DFG form 53.01](http://www.dfg.de/formulare/53_01_elan/) (project proposal).
 * English and German versions of [DFG form 53.02](http://www.dfg.de/formulare/53_02_elan/) (research unit coordination proposal).
+* English and German versions of [DFG form 53.05](http://www.dfg.de/formulare/53_05_elan/) (Emmy Noether Programme).
 * English and German versions of [DFG form 53.20](http://www.dfg.de/formulare/53_20_elan/) (research unit draft proposal).
 * English and German versions of [DFG form 53.200](http://www.dfg.de/formulare/53_200_elan/) (curriculum vitae).
 * A page layout that closely matches the rich text documents provided by the DFG.
